@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzy - Learn, Quiz, Earn Rewards</title>
+    <link rel="stylesheet" href="landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="gradient-orb orb-purple"></div>
+        <div class="gradient-orb orb-orange"></div>
+        <div class="pattern-grid"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-text">Quizzy</span>
+            </a>
+            <nav class="nav">
+                <a href="#" class="nav-link active">Quiz</a>
+                <a href="#categories" class="nav-link">Learn</a>
+                <a href="#features" class="nav-link">Rewards</a>
+                <a href="#cta" class="nav-link">About</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-outline">Register</button>
+                <button class="btn btn-solid">Sign In</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#" class="mobile-nav-link active">Quiz</a>
+            <a href="#categories" class="mobile-nav-link">Learn</a>
+            <a href="#features" class="mobile-nav-link">Rewards</a>
+            <a href="#cta" class="mobile-nav-link">About</a>
+        </nav>
+        <div class="mobile-actions">
+            <button class="btn btn-outline btn-full">Register</button>
+            <button class="btn btn-solid btn-full">Sign In</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-sparkles"></i>
+                <span>The ultimate quiz experience</span>
+            </div>
+            <h1 class="hero-title">
+                Learn, Quiz,<br>Earn Rewards
+            </h1>
+            <p class="hero-subtitle">
+                Join thousands of students and teachers on the ultimate quiz platform. Test your knowledge, compete with peers, and win exciting rewards
+            </p>
+            <div class="hero-buttons">
+                <a href="index.html" class="btn btn-gradient">Get Started</a>
+                <a href="#categories" class="btn btn-solid">Explore Quizzes</a>
+            </div>
+            <div class="social-proof">
+                <div class="avatar-stack">
+                    <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=1')"></div>
+                    <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=2')"></div>
+                    <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=3')"></div>
+                    <div class="avatar" style="background-image: url('https://i.pravatar.cc/100?img=4')"></div>
+                </div>
+                <span class="social-proof-text"><strong>5,000+</strong> students joined this week</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-book-open"></i>
+                    <span>Categories</span>
+                </div>
+                <h2 class="section-title">Explore Quiz Categories</h2>
+                <p class="section-subtitle">Discover quizzes across various subjects to test and expand your knowledge</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-color="blue">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="category-title">Science & Tech</h3>
+                    <p class="category-desc">Test your knowledge in science & tech with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="category-card" data-color="pink">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3 class="category-title">Biology</h3>
+                    <p class="category-desc">Test your knowledge in biology with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="category-card" data-color="green">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3 class="category-title">Mathematics</h3>
+                    <p class="category-desc">Test your knowledge in mathematics with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="category-card" data-color="amber">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="category-title">General Knowledge</h3>
+                    <p class="category-desc">Test your knowledge in general knowledge with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="category-card" data-color="purple">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="category-title">Chemistry</h3>
+                    <p class="category-desc">Test your knowledge in chemistry with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="category-card" data-color="red">
+                    <div class="category-accent"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3 class="category-title">Current Affairs</h3>
+                    <p class="category-desc">Test your knowledge in current affairs with our challenging quizzes</p>
+                    <a href="index.html" class="category-link">
+                        <span>Explore Quizzes</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Features</span>
+                </div>
+                <h2 class="section-title">Why Quizzy</h2>
+                <p class="section-subtitle">Discover quizzes across various subjects to test and expand your knowledge</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #261544;">
+                        <i class="fas fa-brain" style="color: #5C00FF;"></i>
+                    </div>
+                    <h3 class="feature-title">Personalized Learning</h3>
+                    <p class="feature-desc">Adaptive quizzes that adjust to your knowledge level and learning pace</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #183826;">
+                        <i class="fas fa-chart-line" style="color: #00FF70;"></i>
+                    </div>
+                    <h3 class="feature-title">Progress Tracking</h3>
+                    <p class="feature-desc">Adaptive quizzes that adjust to your knowledge level and learning pace</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #432521;">
+                        <i class="fas fa-gift" style="color: #F15540;"></i>
+                    </div>
+                    <h3 class="feature-title">Reward System</h3>
+                    <p class="feature-desc">Earn points, badges, and real rewards for your achievements</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #45321A;">
+                        <i class="fas fa-trophy" style="color: #FF8E00;"></i>
+                    </div>
+                    <h3 class="feature-title">Competitive Leaderboards</h3>
+                    <p class="feature-desc">Compete with peers and climb the ranks in various categories</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #1D2B44;">
+                        <i class="fas fa-chalkboard-teacher" style="color: #005CFF;"></i>
+                    </div>
+                    <h3 class="feature-title">Teacher Dashboard</h3>
+                    <p class="feature-desc">Comprehensive tools for educators to create and manage quizzes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: #332244;">
+                        <i class="fas fa-mobile-alt" style="color: #7F00FF;"></i>
+                    </div>
+                    <h3 class="feature-title">Mobile Friendly</h3>
+                    <p class="feature-desc">Access quizzes anytime, anywhere on any device</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Start Your<br>Quiz Journey?</h2>
+                    <p class="cta-subtitle">Join thousands of students and teachers. Sign up today and get access to all features</p>
+                    <div class="cta-buttons">
+                        <a href="index.html" class="btn btn-solid-dark">Create Account</a>
+                        <a href="#categories" class="btn btn-outline-dark">Explore Quizzes</a>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">Quizzy</span>
+                    </a>
+                    <p class="footer-desc">The ultimate quiz platform for students and teachers. Learn, compete, and earn rewards</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>For Teachers</h4>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Culture</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">Pricing</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact us</h4>
+                        <ul class="contact-list">
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>contact@quizzy.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <span>(414) 687 - 5892</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>794 Mcallister St<br>San Francisco, 94102</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="copyright">Copyright © 2025 Quizzy</p>
+                <p class="legal-links">All Rights Reserved | <a href="#">Terms and Conditions</a> | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-bars');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                        // Close mobile menu if open
+                        mobileMenu.classList.remove('active');
+                        mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                        mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    }
+                }
+            });
+        });
+
+        // Header scroll effect
+        const header = document.querySelector('.header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.category-card, .feature-card, .cta-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+
+
